@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Checkout Mundial Cromo" />
+  <title>Mundial Cromo | Checkout</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero-wrap" aria-label="Mundial Cromo">
+      <img src="/hero.png" alt="Mundial Cromo - Curso profissional de banho de cromo" class="hero-image" />
+    </section>
+
+    <section class="checkout-card">
+      <form id="checkoutForm" novalidate>
+        <section class="fields-section">
+          <label class="sr-only" for="name">Nome</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Nome" required />
+
+          <label class="sr-only" for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="E-mail" required />
+
+          <label class="sr-only" for="emailConfirm">Confirmar e-mail</label>
+          <input id="emailConfirm" name="emailConfirm" type="email" autocomplete="email" placeholder="Confirmar e-mail" required />
+
+          <div class="split-fields">
+            <label class="sr-only" for="taxId">CPF/CNPJ</label>
+            <input id="taxId" name="taxId" type="text" inputmode="numeric" placeholder="CPF/CNPJ" required />
+
+            <div class="phone-field">
+              <span class="phone-prefix" aria-hidden="true">🇧🇷 +55</span>
+              <label class="sr-only" for="phone">Telefone</label>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="Telefone" required />
+            </div>
+          </div>
+        </section>
+
+        <section class="payment-method" aria-label="Método de pagamento">
+          <div class="pix-option selected">
+            <span class="selected-check" aria-hidden="true">✓</span>
+            <div class="pix-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5.59935 5.63592C5.50809 5.63592 5.46239 5.52558 5.52692 5.46105L8.27602 2.71191C9.22885 1.7627 10.7708 1.7627 11.7237 2.71191L14.4728 5.46105C14.5373 5.52558 14.4916 5.63592 14.4004 5.63592C13.8185 5.63592 13.2693 5.8614 12.8584 6.276L10.3853 8.73813C10.1708 8.9527 9.82892 8.9527 9.61435 8.73813L7.14134 6.276C6.73039 5.8614 6.18124 5.63592 5.59935 5.63592Z" fill="currentColor"/>
+                <path d="M14.4004 14.3652C14.4916 14.3652 14.5373 14.4755 14.4728 14.5401L11.7237 17.2892C10.7708 18.2384 9.22885 18.2384 8.27602 17.2892L5.52692 14.5401C5.46239 14.4755 5.50809 14.3652 5.59935 14.3652C6.18124 14.3652 6.73039 14.1397 7.14134 13.7251L9.61435 11.263C9.82892 11.0484 10.1708 11.0484 10.3853 11.263L12.8584 13.7251C13.2693 14.1397 13.8185 14.3652 14.4004 14.3652Z" fill="currentColor"/>
+                <path d="M17.2881 11.724L16.0643 12.9477C15.6231 13.389 15.0246 13.6369 14.4005 13.6369C14.0114 13.6369 13.6477 13.4842 13.3713 13.2114L10.8983 10.7457C10.4037 10.251 9.59632 10.251 9.10172 10.7457L6.62871 13.2114C6.35231 13.4842 5.98864 13.6369 5.5995 13.6369C4.97544 13.6369 4.37694 13.389 3.93566 12.9477L2.7119 11.724C1.7627 10.7711 1.7627 9.2291 2.7119 8.27625L3.93566 7.05247C4.37694 6.61119 4.97544 6.36328 5.5995 6.36328C5.98864 6.36328 6.35231 6.51603 6.62871 6.78879L9.10172 9.25456C9.34902 9.50186 9.67633 9.62551 10 9.62551C10.3237 9.62551 10.651 9.50186 10.8983 9.25456L13.3713 6.78879C13.6477 6.51603 14.0114 6.36328 14.4005 6.36328C15.0246 6.36328 15.6231 6.61119 16.0643 7.05247L17.2881 8.27625C18.2373 9.2291 18.2373 10.7711 17.2881 11.724Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <span>Pix</span>
+          </div>
+        </section>
+
+        <section class="pix-info-box">
+          <div class="pix-info-inner">
+            <h2>Informações sobre o pagamento via pix:</h2>
+            <ul>
+              <li>Valor à vista: <strong>R$ 297,00</strong>.</li>
+              <li>Liberação imediata após confirmação.</li>
+              <li>É simples, só usar o aplicativo de seu banco para pagar PIX.</li>
+              <li>Pagamento processado com segurança pela integração PayShark.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="upsells" aria-label="Ofertas adicionais">
+          <article class="upsell-card">
+            <header>SIM, EU ACEITO ESSA OFERTA ESPECIAL DE LANÇAMENTO!</header>
+            <label class="upsell-content" for="upsellCalculator">
+              <span class="arrow" aria-hidden="true">➜</span>
+              <input id="upsellCalculator" type="checkbox" />
+              <span>
+                <strong class="upsell-title">Calculadora de Prestação de Serviço:</strong>
+                Com nossa calculadora você saberá exatamente quanto cobrar e qual sua margem de lucro segura para prestar seus serviços. Adicione à compra e garanta o valor promocional de lançamento - <strong>R$ 97,00</strong>.
+              </span>
+            </label>
+          </article>
+
+          <article class="upsell-card">
+            <header>GARANTA HOJE O CURSO DE ZINCAGEM/GALVANIZAÇÃO (COM VALOR PROMOCIONAL)</header>
+            <label class="upsell-content" for="upsellGalvanizing">
+              <span class="arrow" aria-hidden="true">➜</span>
+              <input id="upsellGalvanizing" type="checkbox" />
+              <span>
+                <strong class="upsell-title">CURSO DE GALVANIZAÇÃO/ZINCAGEM:</strong>
+                Adicionar a compra e garantir o desconto - <strong>R$ 97,00</strong>
+              </span>
+            </label>
+          </article>
+
+          <article class="upsell-card">
+            <header>GARANTA HOJE O CURSO DE PINTURA ELETROSTÁTICA (COM VALOR PROMOCIONAL)</header>
+            <label class="upsell-content" for="upsellPainting">
+              <span class="arrow" aria-hidden="true">➜</span>
+              <input id="upsellPainting" type="checkbox" />
+              <span>
+                <strong class="upsell-title">CURSO DE PINTURA ELETROSTÁTICA:</strong>
+                Adicionar a compra e garantir o desconto - <strong>R$ 97,00</strong>
+              </span>
+            </label>
+          </article>
+        </section>
+
+        <section class="total-card">
+          <span>Total da compra</span>
+          <strong id="checkoutTotal">R$ 297,00</strong>
+        </section>
+
+        <p id="formMessage" class="form-message" role="alert" aria-live="polite"></p>
+
+        <button id="generatePixBtn" type="submit" class="pay-button">Pagar agora</button>
+
+        <footer class="checkout-footer">
+          <div class="secure-brand">🔒 Compra segura</div>
+          <p>Ao clicar em “Pagar agora”, você confirma os dados informados e concorda com os termos desta oferta.</p>
+          <p>Este site utiliza conexão segura para processar o pagamento.</p>
+        </footer>
+      </form>
+    </section>
+  </main>
+
+  <div id="pixModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="pixModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Fechar">×</button>
+      <h2 id="pixModalTitle">Pagamento via Pix</h2>
+      <p class="modal-subtitle">Escaneie o QR Code ou copie o código Pix abaixo.</p>
+      <p class="modal-total">Total: <strong id="modalTotal">R$ 297,00</strong></p>
+      <div id="modalQr" class="qr-container" aria-label="QR Code Pix"></div>
+      <label for="pixCode">Pix Copia e Cola</label>
+      <textarea id="pixCode" rows="4" readonly></textarea>
+      <button id="copyPixModalBtn" type="button" class="copy-button">Copiar código Pix</button>
+    </div>
+  </div>
+</body>
+</html>
